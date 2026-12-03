@@ -1,0 +1,6 @@
+interface:
+  display_name: "Decision Advisor"
+  short_description: "Compare options and explain what would change the recommendation."
+  default_prompt: "Use $decision-advisor to recommend an option that fits my goal and constraints."
+policy:
+  allow_implicit_invocation: false
